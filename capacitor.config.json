@@ -1,0 +1,14 @@
+{
+  "appId": "com.rabbitfarm.manager",
+  "appName": "Rabbit Farm Manager",
+  "webDir": "dist",
+  "android": {
+    "adjustMarginsForEdgeToEdge": "auto"
+  },
+  "plugins": {
+    "LocalNotifications": {
+      "smallIcon": "ic_stat_rabbit",
+      "iconColor": "#1F6B3A"
+    }
+  }
+}
